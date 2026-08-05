@@ -2,7 +2,7 @@
 
 I'm a UK-based Games Developer specialising in **Unity (C#)**, with a focus on gameplay systems, simulation, AI behaviour, multiplayer networking, and performance optimisation.
 
-Currently a **gameplay programmer at [Shiverbug Studios](https://shiverbugstudios.com/)**, building the character and enemy systems in Unity 6 on *Out of Water*, an original two-player splitscreen co-op platformer. I graduated from **Teesside University in July 2026 with First Class Honours** in BSc (Hons) Games Development (80% overall), and my final-year artefact **won Best Games Programming and Development Artefact at ExpoTees 2026**.
+Currently a **gameplay programmer at [Shiverbug Studios](https://shiverbugstudios.com/)**, building the character and enemy systems in Unity 6 on *Out of Water*, an original two-player splitscreen co-op platformer. I graduated from **Teesside University in July 2026 with First Class Honours** in BSc (Hons) Games Development (80% overall), and my final-year artefact **won Best Games Programming and Development Artefact at ExpoTees 2026**. I've been making games in Unity since 2018, and building them consistently since 2023.
 
 I enjoy building games with interconnected systems: management sims, automation-inspired mechanics, RTS-style AI, scalable entity simulations, and technical prototypes that turn design ideas into playable systems.
 
