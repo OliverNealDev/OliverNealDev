@@ -2,29 +2,30 @@
 
 I'm a UK-based Games Developer specialising in **Unity (C#)**, with a focus on gameplay systems, simulation, AI behaviour, multiplayer networking, and performance optimisation.
 
-Currently a **gameplay programmer (intern) at [Shiverbug Studios](https://shiverbugstudios.com/)**, building character and enemy systems in Unity 6 on *Out of Water*, an original two-player splitscreen platformer. I graduated from **Teesside University in July 2026 with First Class Honours** in BSc (Hons) Games Development (80% overall), and my final-year artefact **won Best Games Programming and Development Artefact at ExpoTees 2026**.
+Currently a **gameplay programmer at [Shiverbug Studios](https://shiverbugstudios.com/)**, building the character and enemy systems in Unity 6 on *Out of Water*, an original two-player splitscreen co-op platformer. I graduated from **Teesside University in July 2026 with First Class Honours** in BSc (Hons) Games Development (80% overall), and my final-year artefact **won Best Games Programming and Development Artefact at ExpoTees 2026**.
 
 I enjoy building games with interconnected systems — management sims, automation-inspired mechanics, RTS-style AI, scalable entity simulations, and technical prototypes that turn design ideas into playable systems.
 
-🎮 Portfolio: [oliverneal.dev](https://oliverneal.dev)  
-🕹️ Itch.io: [olivernealdev.itch.io](https://olivernealdev.itch.io)  
-💼 LinkedIn: [Oliver Neal](https://www.linkedin.com/in/oliver-neal-197b74290/)  
+🎮 Portfolio: [oliverneal.dev](https://oliverneal.dev)
+🕹️ Itch.io: [olivernealdev.itch.io](https://olivernealdev.itch.io)
+📺 YouTube: [@OliverNealDev](https://www.youtube.com/@OliverNealDev)
+💼 LinkedIn: [Oliver Neal](https://www.linkedin.com/in/oliverjackneal/)
 
 ---
 
 ## 🧠 What I Work With
 
-**Languages & Engines**  
+**Languages & Engines**
 `C#` `Unity 2D/3D` `Unity 6` `Unreal Engine 5` `Python` `HLSL`
 
-**Game Development**  
-`Gameplay Programming` `Systems Design` `AI Behaviour` `Finite State Machines` `Object-Oriented Programming`  
+**Game Development**
+`Gameplay Programming` `Systems Design` `AI Behaviour` `Finite State Machines` `Object-Oriented Programming`
 `UI Implementation` `UI Toolkit` `Shader Graph` `Debugging` `Profiling` `Performance Optimisation`
 
-**Multiplayer & Services**  
+**Multiplayer & Services**
 `Unity Netcode for GameObjects` `Unity Authentication` `Relay` `Lobbies` `Cloud Save` `Splitscreen Co-op`
 
-**Tools**  
+**Tools**
 `Git` `Unity Version Control / Plastic SCM` `FMOD` `Visual Studio` `JetBrains Rider` `Trello` `Figma`
 
 ---
@@ -38,7 +39,7 @@ Every project below has a full technical breakdown on my portfolio.
 
 A futuristic station management game where passengers, facilities, trains, and ratings feed into each other to create a lively simulation. Built solo as my final-year artefact, where it scored 90/100.
 
-**Built with:** `Unity 3D` `AI Navigation` `Finite State Machines` `Object Pooling` `Management Systems`  
+**Built with:** `Unity 3D` `AI Navigation` `Finite State Machines` `Object Pooling` `Management Systems`
 [Breakdown](https://oliverneal.dev/cyber-station.html) · [Play on itch.io](https://olivernealdev.itch.io/cyber-station)
 
 ---
@@ -46,7 +47,7 @@ A futuristic station management game where passengers, facilities, trains, and r
 ### [Tile Turfer](https://oliverneal.dev/tile-turfer.html)
 A top-down turf-war shooter where map coverage directly affects offensive power. One territory percentage drives difficulty, fire rate and enemy AI at once, across procedurally generated caves with runtime 2D navigation.
 
-**Built with:** `Unity 2D` `Tilemaps` `Procedural Generation` `Runtime NavMesh` `AI Navigation`  
+**Built with:** `Unity 2D` `Tilemaps` `Procedural Generation` `Runtime NavMesh` `AI Navigation`
 [Breakdown](https://oliverneal.dev/tile-turfer.html) · [Play on itch.io](https://olivernealdev.itch.io/tile-turfer) · [Source](https://github.com/OliverNealDev/TileTurfer)
 
 ---
@@ -54,7 +55,7 @@ A top-down turf-war shooter where map coverage directly affects offensive power.
 ### [Minimalists](https://oliverneal.dev/minimalists.html)
 A minimalist 3D RTS built around interconnected structures, AI behaviour, and node-based strategy. Commit forces by percentage against enemy AI that scales from duels to four-way free-for-alls.
 
-**Built with:** `Unity 3D` `Finite State Machines` `AI Behaviour` `Level Design`  
+**Built with:** `Unity 3D` `Finite State Machines` `AI Behaviour` `Level Design`
 [Breakdown](https://oliverneal.dev/minimalists.html) · [Play on itch.io](https://olivernealdev.itch.io/minimalists) · [Source](https://github.com/OliverNealDev/Minimalists)
 
 ---
@@ -62,7 +63,7 @@ A minimalist 3D RTS built around interconnected structures, AI behaviour, and no
 ### [Unicellular](https://oliverneal.dev/unicellular.html)
 An idle entity simulation handling thousands of interacting units using FSMs and optimisation techniques. Stress-tested at 1,000 and 10,000 entities via a decoupled multi-rate tick and time-sliced proximity AI.
 
-**Built with:** `Unity` `FSMs` `Entity Simulation` `Performance Optimisation`  
+**Built with:** `Unity` `FSMs` `Entity Simulation` `Performance Optimisation`
 [Breakdown](https://oliverneal.dev/unicellular.html) · [Play on itch.io](https://olivernealdev.itch.io/unicellular)
 
 ---
@@ -70,7 +71,7 @@ An idle entity simulation handling thousands of interacting units using FSMs and
 ### [3D Netcode Tank Game](https://oliverneal.dev/tank-game.html)
 A server-authoritative multiplayer tank shooter: Relay-hosted sessions, cloud authentication, a decoupled turret aiming rig, and a 64-ray hitscan resolved on the server.
 
-**Built with:** `Unity 3D` `Netcode for GameObjects` `Unity Relay` `Authentication` `Server Authority`  
+**Built with:** `Unity 3D` `Netcode for GameObjects` `Unity Relay` `Authentication` `Server Authority`
 [Breakdown](https://oliverneal.dev/tank-game.html) · [Source](https://github.com/OliverNealDev/NetcodeTankGame)
 
 ---
@@ -78,7 +79,7 @@ A server-authoritative multiplayer tank shooter: Relay-hosted sessions, cloud au
 ### [Pinnable](https://oliverneal.dev/pinnable.html)
 A 2D arcade score-attack game: catch marbles from a moving cannon and dodge the pins, against a weighted spawn director that ramps up the harder you play.
 
-**Built with:** `Unity 2D` `Physics` `Spawn Directors` `Arcade Design`  
+**Built with:** `Unity 2D` `Physics` `Spawn Directors` `Arcade Design`
 [Breakdown](https://oliverneal.dev/pinnable.html) · [Play on itch.io](https://olivernealdev.itch.io/pinnable) · [Source](https://github.com/OliverNealDev/Pinnable)
 
 ---
@@ -86,29 +87,29 @@ A 2D arcade score-attack game: catch marbles from a moving cannon and dodge the 
 ### [Space Bar Simulator](https://oliverneal.dev/space-bar.html)
 A team project developed as part of Teesside University's Beta Arcade module, built in **Unreal Engine 5** by a team of 10. I worked as one of the gameplay programmers, implementing the player controller on Enhanced Input, a component-based interaction system behind a Blueprint interface, camera-blended interactive stations, and the UI computer terminal.
 
-**Built with:** `Unreal Engine 5` `Blueprints` `Enhanced Input` `Team Collaboration` `Gameplay Programming`  
+**Built with:** `Unreal Engine 5` `Blueprints` `Enhanced Input` `Team Collaboration` `Gameplay Programming`
 [Breakdown](https://oliverneal.dev/space-bar.html)
 
 ---
 
 ## 🎓 Education
 
-**BSc (Hons) Games Development**  
-Teesside University — Graduated July 2026  
+**BSc (Hons) Games Development**
+Teesside University — Graduated July 2026
 First Class Honours, 80% overall
 
-**FdSc Games Technologies**  
+**FdSc Games Technologies**
 Newcastle College University Centre — Graduated July 2025 with a 2:1
 
 ---
 
 ## 📌 Current Focus
 
-- Building character and enemy gameplay systems in Unity 6 at Shiverbug Studios
+- Building the character and enemy gameplay systems in Unity 6 on *Out of Water* at Shiverbug Studios
 - Component-driven state machines, splitscreen co-op, and performance work on shipping projects
 - Developing systems-heavy games with clear, scalable architecture
 - Deepening multiplayer networking and profiling/optimisation practice
-- Creating polished, playable prototypes
+- Open to gameplay, systems, or AI programming opportunities — UK or remote, happy to relocate
 
 ---
 
@@ -117,5 +118,7 @@ Newcastle College University Centre — Graduated July 2025 with a 2:1
 - Portfolio: [oliverneal.dev](https://oliverneal.dev)
 - CV: [oliverneal.dev/cv.html](https://oliverneal.dev/cv.html)
 - Itch.io: [olivernealdev.itch.io](https://olivernealdev.itch.io)
-- LinkedIn: [Oliver Neal](https://www.linkedin.com/in/oliver-neal-197b74290/)
+- YouTube: [@OliverNealDev](https://www.youtube.com/@OliverNealDev)
+- LinkedIn: [Oliver Neal](https://www.linkedin.com/in/oliverjackneal/)
+- X: [@OliverNealDev](https://x.com/OliverNealDev)
 - GitHub: [OliverNealDev](https://github.com/OliverNealDev)
