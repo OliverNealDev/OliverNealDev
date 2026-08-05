@@ -4,7 +4,7 @@ I'm a UK-based Games Developer specialising in **Unity (C#)**, with a focus on g
 
 Currently a **gameplay programmer at [Shiverbug Studios](https://shiverbugstudios.com/)**, building the character and enemy systems in Unity 6 on *Out of Water*, an original two-player splitscreen co-op platformer. I graduated from **Teesside University in July 2026 with First Class Honours** in BSc (Hons) Games Development (80% overall), and my final-year artefact **won Best Games Programming and Development Artefact at ExpoTees 2026**.
 
-I enjoy building games with interconnected systems — management sims, automation-inspired mechanics, RTS-style AI, scalable entity simulations, and technical prototypes that turn design ideas into playable systems.
+I enjoy building games with interconnected systems: management sims, automation-inspired mechanics, RTS-style AI, scalable entity simulations, and technical prototypes that turn design ideas into playable systems.
 
 🎮 Portfolio: [oliverneal.dev](https://oliverneal.dev)
 🕹️ Itch.io: [olivernealdev.itch.io](https://olivernealdev.itch.io)
@@ -28,6 +28,9 @@ I enjoy building games with interconnected systems — management sims, automati
 **Tools**
 `Git` `Unity Version Control / Plastic SCM` `FMOD` `Visual Studio` `JetBrains Rider` `Trello` `Figma`
 
+**AI-Assisted Development**
+`Claude Code` `Codex`: agentic tools I use to accelerate well-scoped implementation work, with the architecture, code review, and quality bar staying mine. Most recently used to design and ship [shiverbugstudios.com](https://shiverbugstudios.com/).
+
 ---
 
 ## 🚀 Featured Projects
@@ -35,7 +38,7 @@ I enjoy building games with interconnected systems — management sims, automati
 Every project below has a full technical breakdown on my portfolio.
 
 ### [Cyber Station](https://oliverneal.dev/cyber-station.html) 🏆
-**Winner — Best Games Programming and Development Artefact, ExpoTees 2026**
+**Winner: Best Games Programming and Development Artefact, ExpoTees 2026**
 
 A futuristic station management game where passengers, facilities, trains, and ratings feed into each other to create a lively simulation. Built solo as my final-year artefact, where it scored 90/100.
 
@@ -95,11 +98,11 @@ A team project developed as part of Teesside University's Beta Arcade module, bu
 ## 🎓 Education
 
 **BSc (Hons) Games Development**
-Teesside University — Graduated July 2026
+Teesside University · Graduated July 2026
 First Class Honours, 80% overall
 
 **FdSc Games Technologies**
-Newcastle College University Centre — Graduated July 2025 with a 2:1
+Newcastle College University Centre · Graduated July 2025 with a 2:1
 
 ---
 
@@ -109,7 +112,8 @@ Newcastle College University Centre — Graduated July 2025 with a 2:1
 - Component-driven state machines, splitscreen co-op, and performance work on shipping projects
 - Developing systems-heavy games with clear, scalable architecture
 - Deepening multiplayer networking and profiling/optimisation practice
-- Open to gameplay, systems, or AI programming opportunities — UK or remote, happy to relocate
+- Integrating Claude Code and Codex into a disciplined engineering workflow: spec first, AI-accelerated implementation, every line reviewed
+- Open to gameplay, systems, or AI programming opportunities (UK or remote, happy to relocate)
 
 ---
 
