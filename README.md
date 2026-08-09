@@ -21,6 +21,7 @@ I enjoy building games with interconnected systems: management sims, automation-
 **Game Development**
 `Gameplay Programming` `Systems Design` `AI Behaviour` `Finite State Machines` `Object-Oriented Programming`
 `UI Implementation` `UI Toolkit` `Shader Graph` `Debugging` `Profiling` `Performance Optimisation`
+`WebGL Builds & Browser Deployment`
 
 **Multiplayer & Services**
 `Unity Netcode for GameObjects` `Unity Authentication` `Relay` `Lobbies` `Cloud Save` `Splitscreen Co-op`
@@ -40,10 +41,10 @@ Every project below has a full technical breakdown on my portfolio.
 ### [Cyber Station](https://oliverneal.dev/cyber-station.html) 🏆
 **Winner: Best Games Programming and Development Artefact, ExpoTees 2026**
 
-A futuristic station management game where passengers, facilities, trains, and ratings feed into each other to create a lively simulation. Built solo as my final-year artefact, where it scored 90/100.
+A futuristic station management game where passengers, facilities, trains, and ratings feed into each other to create a lively simulation. Built solo as my final-year artefact, where it scored 90/100. Now playable in the browser.
 
-**Built with:** `Unity 3D` `AI Navigation` `Finite State Machines` `Object Pooling` `Management Systems`
-[Breakdown](https://oliverneal.dev/cyber-station.html) · [Play on itch.io](https://olivernealdev.itch.io/cyber-station)
+**Built with:** `Unity 3D` `AI Navigation` `Finite State Machines` `Object Pooling` `Management Systems` `WebGL`
+[Breakdown](https://oliverneal.dev/cyber-station.html) · [Play in your browser](https://olivernealdev.itch.io/cyber-station) · [Source](https://github.com/OliverNealDev/CyberStation)
 
 ---
 
