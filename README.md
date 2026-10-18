@@ -2,7 +2,7 @@
 
 I'm a UK-based Games Developer specialising in **Unity (C#)**, with a focus on gameplay systems, simulation, AI behaviour, multiplayer networking, and performance optimisation.
 
-Currently a **gameplay programmer at [Shiverbug Studios](https://shiverbugstudios.com/)**, building the character and enemy systems in Unity 6 on *Out of Water*, an original two-player splitscreen co-op platformer. I graduated from **Teesside University in July 2026 with First Class Honours** in BSc (Hons) Games Development (80% overall), and my final-year artefact **won Best Games Programming and Development Artefact at ExpoTees 2026**. I've been making games in Unity since 2018, and building them consistently since 2023.
+Currently **Technical Director at [Shiverbug Studios](https://shiverbugstudios.com/)**, leading the technical side of *Out of Water*, an original two-player splitscreen co-op platformer in Unity 6, alongside an **MA in Games Design at Teesside** (2026 to 2028). I graduated from **Teesside University in July 2026 with First Class Honours** in BSc (Hons) Games Development (80% overall), and my final-year artefact **won Best Games Programming and Development Artefact at ExpoTees 2026**. I've been making games in Unity since 2018, and building them consistently since 2023.
 
 I enjoy building games with interconnected systems: management sims, automation-inspired mechanics, RTS-style AI, scalable entity simulations, and technical prototypes that turn design ideas into playable systems.
 
@@ -64,6 +64,14 @@ A minimalist 3D RTS built around interconnected structures, AI behaviour, and no
 
 ---
 
+### [Wanted](https://oliverneal.dev/wanted.html)
+A top-down stealth survival game built in one week for the Tyne to Game jam. A single detection meter drives three-state officer AI (patrol, chase, search last known position) on a runtime-baked 2D NavMesh, against an escalating force of patrol cars, officers and helicopter passes.
+
+**Built with:** `Unity 6` `Finite State Machines` `Runtime NavMesh` `AI Behaviour` `Procedural Placement`
+[Breakdown](https://oliverneal.dev/wanted.html) · [Play on itch.io](https://olivernealdev.itch.io/wanted) · [Source](https://github.com/OliverNealDev/Wanted)
+
+---
+
 ### [Unicellular](https://oliverneal.dev/unicellular.html)
 An idle entity simulation handling thousands of interacting units using FSMs and optimisation techniques. Stress-tested at 1,000 and 10,000 entities via a decoupled multi-rate tick and time-sliced proximity AI.
 
@@ -98,6 +106,9 @@ A team project developed as part of Teesside University's Beta Arcade module, bu
 
 ## 🎓 Education
 
+**MA Games Design (with Advanced Practice)**
+Teesside University · 2026 to 2028, in progress
+
 **BSc (Hons) Games Development**
 Teesside University · Graduated July 2026
 First Class Honours, 80% overall
@@ -109,7 +120,7 @@ Newcastle College University Centre · Graduated July 2025 with a 2:1
 
 ## 📌 Current Focus
 
-- Building the character and enemy gameplay systems in Unity 6 on *Out of Water* at Shiverbug Studios
+- Leading engineering on *Out of Water* at Shiverbug Studios: the character and enemy framework, PR review, and a tagged playtest build every fortnight
 - Component-driven state machines, splitscreen co-op, and performance work on shipping projects
 - Developing systems-heavy games with clear, scalable architecture
 - Deepening multiplayer networking and profiling/optimisation practice
@@ -126,4 +137,5 @@ Newcastle College University Centre · Graduated July 2025 with a 2:1
 - YouTube: [@OliverNealDev](https://www.youtube.com/@OliverNealDev)
 - LinkedIn: [Oliver Neal](https://www.linkedin.com/in/oliverjackneal/)
 - X: [@OliverNealDev](https://x.com/OliverNealDev)
+- Bluesky: [@olivernealdev.bsky.social](https://bsky.app/profile/olivernealdev.bsky.social)
 - GitHub: [OliverNealDev](https://github.com/OliverNealDev)
