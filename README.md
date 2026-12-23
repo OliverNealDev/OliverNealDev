@@ -1,6 +1,6 @@
 ### I’m a Unity and C# programmer leading the tech at [Shiverbug Studios](https://shiverbugstudios.com).
 
-I write player characters, enemy AI and crowd simulations.<br>[Portfolio](https://oliverneal.dev) · [CV](https://oliverneal.dev/cv.html) · [Games](https://olivernealdev.itch.io) · [YouTube](https://www.youtube.com/@OliverNealDev)
+I write player characters, enemy AI and crowd simulations.<br>[Portfolio](https://oliverneal.dev) · [CV](https://oliverneal.dev/cv.html) · [Games](https://olivernealdev.itch.io)
 
 **[Out of Water](https://oliverneal.dev/out-of-water.html)** is our two-player co‑op 3D platformer in Unity 6, in development. I write most of the code.
 
