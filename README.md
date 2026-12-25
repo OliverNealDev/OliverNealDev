@@ -1,12 +1,12 @@
-### I’m a Unity and C# programmer leading the tech at [Shiverbug Studios](https://shiverbugstudios.com).
+### I make games, and I lead the tech at [Shiverbug Studios](https://shiverbugstudios.com).
 
-I write player characters, enemy AI and crowd simulations.<br>[Portfolio](https://oliverneal.dev) · [CV](https://oliverneal.dev/cv.html) · [Games](https://olivernealdev.itch.io)
+Nine games came before Out of Water, and I made seven of those alone.<br>[Portfolio](https://oliverneal.dev) · [CV](https://oliverneal.dev/cv.html) · [Games](https://olivernealdev.itch.io)
 
-**[Out of Water](https://oliverneal.dev/out-of-water.html)** is our two-player co‑op 3D platformer in Unity 6, in development. I write most of the code.
+**[Out of Water](https://oliverneal.dev/out-of-water.html)** is our two-player co‑op 3D platformer, in development. One of you is a turtle, the only one who can dive. The other is a seagull, who gets up where the turtle can’t.
 
 <a href="https://oliverneal.dev/out-of-water.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="media/out-of-water.webp"><source media="(max-width: 767px)" type="image/avif" srcset="media/out-of-water-phone.avif"><source type="image/avif" srcset="media/out-of-water.avif"><img src="media/out-of-water.webp" width="846" alt="Out of Water being played: a seagull surfs away from a waterfall on a turtle’s back, both players share a split screen, the two fight crabs on a beach and glide together, and the turtle swims over a reef"></picture></a>
 
-I rebuilt both characters and the enemies as state machines, and built the co‑op moves and the splitscreen. One of the founders programs as well, and the art, animation and sound are the team’s. [What I built](https://oliverneal.dev/out-of-water.html)
+The characters, the enemies, the co‑op moves and the splitscreen are my work. One of the founders programs as well, and the art, animation and sound are the team’s. [See the game](https://oliverneal.dev/out-of-water.html)
 
 ### I made these five games alone
 
